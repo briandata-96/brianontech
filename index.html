@@ -2,58 +2,66 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Brianontech</title>
 <meta name="description" content="Bài chia sẻ về dữ liệu, điều phối công việc và quản lý dự án.">
 <link rel="alternate" hreflang="vi" href="https://brianontech.com/">
 <link rel="alternate" hreflang="en" href="https://brianontech.com/en.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0d1420;--panel:#14203a;--line:#24365a;--text:#eef3fb;--muted:#9aabc6;--cyan:#9ec1ff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Be Vietnam Pro',system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;padding:14px;min-height:100vh;display:flex;flex-direction:column}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:720px;width:100%;margin:0 auto;flex:1;display:flex;flex-direction:column}
-main{flex:1}
-.post{display:block;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:14px}
-.post:hover,.post:focus-visible{border-color:var(--cyan)}
-.post h2{font-family:'Space Grotesk','Be Vietnam Pro',system-ui,sans-serif;font-size:21px;line-height:1.3;margin-bottom:8px}
-.post p{color:var(--muted);font-size:15px}
-footer{color:var(--muted);font-size:13px;padding:30px 6px 14px}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:dark}
-body{overflow-wrap:break-word}
-header{padding:28px 6px 24px}
-.brand{display:inline-flex;align-items:center;gap:14px;color:var(--text);font-family:'Space Grotesk','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:30px;letter-spacing:-.5px;text-decoration:none}
-.brand img{width:48px;height:48px}
-.brand h1{font:inherit;margin:0}
-.intro{position:relative;overflow:hidden;margin-bottom:28px;padding:30px 28px;font-size:17px;border:1px solid var(--line);border-radius:20px;background:radial-gradient(circle at 100% 0,rgba(47,107,208,.38),transparent 62%),var(--panel)}
-.intro:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(#9ec1ff,#2f6bd0)}
-.intro p{margin-bottom:10px;color:#cbd8ee}
-.intro p:first-child{font-family:'Space Grotesk','Be Vietnam Pro',system-ui,sans-serif;font-size:23px;font-weight:700;line-height:1.35;color:var(--text)}
-.intro p:last-child{margin-bottom:0}
-@media(max-width:600px){.intro{padding:22px 20px 22px 24px;font-size:16px}.intro p:first-child{font-size:20px}}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.lang{display:flex;gap:4px;border:1px solid var(--line);border-radius:30px;padding:3px}
-.lang a{font-size:13px;font-weight:700;padding:5px 12px;border-radius:30px;color:var(--muted);text-decoration:none}
-.lang a[aria-current]{background:var(--cyan);color:#0d1420}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
-<div class="wrap">
-<header><a class="brand" href="./" aria-label="Về trang chủ Brianontech"><img src="favicon.svg" alt=""><h1>Brianontech</h1></a><nav class="lang" aria-label="Language"><a href="./" lang="vi" aria-current="page">VI</a><a href="en.html" lang="en">EN</a></nav></header>
-<section class="intro">
-<p>Xin chào, mình là Tuấn (Brian).</p>
-<p>Mình từng là 3D designer, rồi chuyển sang product development, và hiện tại làm coordinator.</p>
-<p>Ở đây mình chia sẻ lại hành trình đó, những kỹ năng mình đã tích lũy và cách mình đi qua từng chặng.</p>
-</section>
+<header class="top"><div class="w">
+<a class="brand" href="./"><img src="favicon.svg" alt="">Brianontech</a>
+<nav class="nav"><a aria-current="page" href="./">Trang chủ</a><a href="#bai-viet">Bài viết</a><a href="#gioi-thieu">Giới thiệu</a></nav>
+<div class="tools"><a href="./" lang="vi" aria-current="true">VI</a><a href="en.html" lang="en">EN</a>
+<button class="theme" type="button" aria-label="Đổi sáng tối" title="Đổi sáng tối"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></button><a class="cta" href="bang-theo-doi-du-an.html">Đọc bài mới</a></div>
+</div></header>
+<!--cta:<a class="cta" href="bang-theo-doi-du-an.html">Đọc bài mới</a>-->
 <main>
-<a class="post" href="bang-theo-doi-du-an.html">
-<h2>Một bảng theo dõi dự án cần những cột nào</h2>
-<p>Bảy cột đủ dùng cho một nhóm nhỏ, ba quy ước đi kèm và những lỗi hay gặp.</p>
-</a>
-</main>
-<footer>© 2026 Brianontech</footer>
+<section class="hero">
+<img src="img-hero.jpg" alt="">
+<div class="w">
+<h1>Từ khối 3D đến tiến độ dự án</h1>
+<p>Mình là Tuấn (Brian). Ở đây mình chia sẻ lại hành trình, những kỹ năng đã tích lũy và cách mình đi qua từng chặng.</p>
+<a class="btn" href="#gioi-thieu">Xem hành trình</a>
 </div>
+</section>
+<section class="w trio" id="gioi-thieu">
+<article class="stage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9ZM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><div><small>Nơi bắt đầu</small><h3>3D designer</h3><p>Dựng hình từ ý tưởng.</p></div></article>
+<article class="stage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5ZM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><div><small>Chuyển hướng</small><h3>Product development</h3><p>Từ hình khối sang sản phẩm làm ra được.</p></div></article>
+<article class="stage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v14H4ZM10 4h4v9h-4ZM16 4h4v12h-4Z"/></svg><div><small>Hiện tại</small><h3>Coordinator</h3><p>Nối người, việc và hạn lại với nhau.</p></div></article>
+</section>
+<section class="w sec">
+<h2>Chủ đề</h2>
+<div class="four">
+<a class="tile" href="bang-theo-doi-du-an.html"><img src="img-plan.jpg" alt="Laptop và sổ kế hoạch trên bàn gỗ" loading="lazy"><div><h3>Quản lý dự án</h3><p>1 bài viết</p></div></a>
+<div class="tile"><img src="img-3d.jpg" alt="Màn hình đang mở phần mềm dựng mô hình 3D" loading="lazy"><div><h3>Thiết kế 3D</h3><p>Sắp có</p></div></div>
+<div class="tile"><img src="img-product.jpg" alt="Những bàn tay đang phác bản vẽ sản phẩm" loading="lazy"><div><h3>Phát triển sản phẩm</h3><p>Sắp có</p></div></div>
+<div class="tile"><img src="img-coord.jpg" alt="Bảng kanban dán giấy ghi chú" loading="lazy"><div><h3>Điều phối</h3><p>Sắp có</p></div></div>
+</div>
+</section>
+<section class="band" id="bai-viet">
+<div class="w">
+<div><h2>Bài viết mới</h2><p>Ghi chép ngắn về những gì mình dùng khi làm việc.</p><a class="btn" href="bang-theo-doi-du-an.html">Đọc bài →</a></div>
+<div class="three">
+<a class="tile" href="bang-theo-doi-du-an.html"><img src="img-post-todo.jpg" alt="Sổ ghi việc cạnh bàn phím" loading="lazy"><div><h3>Một bảng theo dõi dự án cần những cột nào</h3><p>Quản lý dự án</p></div></a>
+<div class="tile"><img src="img-post-journey.jpg" alt="Bàn làm việc gỗ với laptop" loading="lazy"><div><h3>Từ 3D designer sang product development</h3><p>Sắp có</p></div></div>
+<div class="tile"><img src="img-post-desk.jpg" alt="Sổ mở cạnh bàn phím và kính" loading="lazy"><div><h3>Những điều mình học khi làm coordinator</h3><p>Sắp có</p></div></div>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="w">
+<div class="f">
+<div><h3>Brianontech</h3><p>Ghi chép về dữ liệu, điều phối công việc và quản lý dự án.</p></div>
+<div><h3>Đi tới</h3><a href="./">Trang chủ</a><a href="#bai-viet">Bài viết</a><a href="#gioi-thieu">Giới thiệu</a></div>
+<div><h3>Ngôn ngữ</h3><a href="./" lang="vi">Tiếng Việt</a><a href="en.html" lang="en">English</a></div>
+</div>
+<p class="copy">© 2026 Brianontech &middot; Photos: Pexels</p>
+</div></footer>
+<script>document.querySelector('.theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}}</script>
 </body>
 </html>
