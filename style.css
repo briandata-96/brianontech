@@ -187,3 +187,9 @@ main:has(>.band)+footer{margin-top:0}
 .doc td:nth-child(3):before{content:"Ví dụ: "}
 html:lang(en) .doc td:nth-child(3):before{content:"Example: "}
 }
+
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.two .tile img{aspect-ratio:16/9}
+.topic{padding-bottom:72px}
+.tag a{color:inherit}.tag a:hover{text-decoration:underline}
+@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}}
