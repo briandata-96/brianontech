@@ -230,3 +230,38 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 @media(max-width:860px){.cv-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.steps,.steps.six{grid-template-columns:minmax(0,1fr)}.sub .nav{display:flex;gap:14px;font-size:13px;margin:0 0 0 4px}.sub .brand{font-size:0;gap:0}}
 @media print{.top,footer,.no-print{display:none!important}body,html{background:#fff;color:#000}.doc,.panel{box-shadow:none;border:1px solid #ddd}.head{padding:0 0 16px}.cv-grid{grid-template-columns:minmax(0,1fr) 240px}}
+
+/* ---- khuôn bài viết ở trang riêng (3d, project, cv): mau-bai-viet.html / post-template.html ---- */
+.tpl-note{margin-top:28px;border:1px dashed var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:12px;padding:14px 18px;font-size:14px;color:var(--grey)}
+.tpl-note b{display:block;color:var(--accent);margin-bottom:2px}
+.meta{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;font-weight:600;color:var(--grey)}
+.meta span+span:before{content:"·";margin-right:18px;color:var(--hair)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 20px}
+.facts div{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:14px 16px}
+.facts dt{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.facts dd{font-weight:700;font-size:15px;margin-top:4px;line-height:1.4}
+.doc figure{margin:20px 0 24px}
+.doc figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.doc figcaption{font-size:13px;color:var(--grey);margin-top:8px}
+.doc .hint{font-size:14px;color:var(--grey)}
+.doc .chips{padding-left:0}
+.doc .chips li{margin:0}
+.pairs{list-style:none;padding:0!important;display:grid;gap:10px}
+.pairs li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:4px 18px;padding:12px 14px;border:1px solid var(--hair);border-radius:12px;margin:0}
+.pairs b{color:var(--ink)}
+.pairs span{color:var(--grey)}
+.take{margin:28px 0 8px;padding:18px 22px;border-left:4px solid var(--tone);border-radius:0 12px 12px 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+.take h3{font-size:16px;margin-bottom:8px;color:var(--accent)}
+.take ul{margin:0}
+.take li:last-child{margin-bottom:0}
+.star{list-style:none;padding:0!important;display:grid;gap:12px}
+.star li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;padding:14px;border:1px solid var(--hair);border-radius:12px;margin:0}
+.star .k{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--tone);color:#fff;font-size:18px}
+.star h3{font-size:16px}
+.star p{margin:2px 0 0;font-size:15px;color:var(--grey)}
+.checks{list-style:none;padding:0!important}
+.checks li{position:relative;padding-left:30px}
+.checks li:before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid var(--accent);border-radius:5px}
+.next{margin-top:24px;justify-content:space-between}
+@media(max-width:620px){.pairs li{grid-template-columns:minmax(0,1fr)}.meta span+span:before{margin-right:10px}}
+@media print{.tpl-note{display:none}}
