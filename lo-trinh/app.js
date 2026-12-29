@@ -117,7 +117,7 @@ function renderDash(){
   var h='';
   h+='<div class="rm-card rm-top"><div><p class="rm-k">'+t.goal+'</p><h2>'+esc(c.goal)+'</h2><p class="rm-sub">'+fmt(c.start)+' → '+fmt(c.end)+'</p></div><div class="rm-acts"><button class="rm-b" data-a="edit">'+t.edit+'</button><button class="rm-b" data-a="export">'+t.exp+'</button><label class="rm-b">'+t.imp+'<input type="file" accept=".json,application/json" data-a="import"></label></div></div>';
   h+='<div class="rm-grid rm-stats"><div class="rm-card"><div class="rm-num">'+big+'<span>'+(before?t.toStart:t.left)+'</span></div><div class="rm-bar"><i style="width:'+pct+'%"></i></div><p class="rm-note">'+f(t.passed,{p:pct,w:wk,n:weeksN})+'</p></div>';
-  h+='<div class="rm-card"><div class="rm-num"><b class="rm-fire">'+st+'</b><span>'+t.streak+'</span></div><p class="rm-note">'+f(t.total,{f:tt.full,h:tt.hours})+'</p></div>';
+  h+='<div class="rm-card"><div class="rm-num"><b class="rm-fire">'+st+'</b><span>'+t.streak+'</span></div><p class="rm-note">'+f(t.total,{f:tt.full,h:L==='vi'?String(tt.hours).replace('.',','):tt.hours})+'</p></div>';
   h+='<div class="rm-card"><p class="rm-k">'+t.curPhase+'</p><b style="display:block;font-size:17px;margin:6px 0 4px">'+(cur?esc(cur.name):'–')+'</b><p class="rm-note">'+(cur?esc(cur.focus):'')+'</p></div></div>';
   if(ph.length){
     h+='<div class="rm-grid rm-phases" style="--n:'+Math.min(ph.length,4)+'">';
