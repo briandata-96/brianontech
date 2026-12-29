@@ -276,3 +276,6 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 .heatmini{width:100%;height:auto;color:var(--ink)}
 @media(max-width:720px){.toolcard{grid-template-columns:minmax(0,1fr)}.heatmini{max-width:260px}}
 @media(prefers-reduced-motion:reduce){.toolcard{transition:none}}
+
+.band .three.duo{grid-template-columns:repeat(2,1fr)}
+@media(max-width:720px){.band .three.duo{grid-template-columns:minmax(0,1fr)}}
