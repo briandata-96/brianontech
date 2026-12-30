@@ -279,3 +279,14 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 
 .band .three.duo{grid-template-columns:repeat(2,1fr)}
 @media(max-width:720px){.band .three.duo{grid-template-columns:minmax(0,1fr)}}
+
+/* ---- trang chủ: dải giới thiệu ba cột chồng lên ảnh lớn ---- */
+.intro{position:relative;margin-top:-72px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border:1px solid var(--hair);border-radius:18px;box-shadow:var(--shadow-up)}
+.intro article{padding:26px 30px 28px}
+.intro article+article{border-left:1px solid var(--hair)}
+.intro .eye{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--accent)}
+.intro .eye svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.intro h3{font-size:19px;margin:10px 0 6px}
+.intro p:not(.eye){font-size:14.5px;color:var(--grey);line-height:1.55}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr);margin-top:-40px}.intro article{padding:20px 22px}.intro article+article{border-left:0;border-top:1px solid var(--hair)}}
+@media(max-width:720px){.intro{margin-top:-28px}}
