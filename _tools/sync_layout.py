@@ -12,9 +12,9 @@ CSS_VERSION = "20261230b"   # đổi số này khi sửa style.css để trình 
 
 NAV = {  # (khóa mục, nhãn, link)
     "vi": [("home", "Trang chủ", "/"), ("project", "Dự án", "/project/"), ("tech", "Kỹ thuật", "/3d/"),
-           ("cv", "CV", "/cv/"), ("plan", "Lộ trình học", "/lo-trinh/")],
+           ("cv", "CV", "/cv/"), ("plan", "Kế hoạch", "/ke-hoach/")],
     "en": [("home", "Home", "/en.html"), ("project", "Projects", "/project/en.html"), ("tech", "Technical", "/3d/en.html"),
-           ("cv", "CV", "/cv/en.html"), ("plan", "Learning plan", "/lo-trinh/en.html")],
+           ("cv", "CV", "/cv/en.html"), ("plan", "Planner", "/ke-hoach/en.html")],
 }
 CTA = {"vi": ("Đọc bài mới", "/bang-theo-doi-du-an.html"), "en": ("Latest post", "/project-tracker.html")}
 TXT = {
@@ -22,7 +22,7 @@ TXT = {
     "en": dict(desc="Notes on project management and furniture product development.", go="Go to", lang="Language", theme="Toggle light and dark"),
 }
 # Trang thuộc mục nào: theo thư mục, theo tên file, hoặc theo link chủ đề trong bài.
-DIR_SECTION = {"project": "project", "3d": "tech", "cv": "cv", "lo-trinh": "plan"}
+DIR_SECTION = {"project": "project", "3d": "tech", "cv": "cv", "ke-hoach": "plan"}
 FILE_SECTION = {"index.html": "home", "en.html": "home",
                 "quan-ly-du-an.html": "project", "project-management.html": "project",
                 "thiet-ke-va-phat-trien-san-pham.html": "tech", "design-and-product-development.html": "tech"}

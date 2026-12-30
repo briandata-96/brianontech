@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A plan and progress tracker: bringing project tracking to everyday goals – Brianontech</title>
+<meta name="description" content="Case study: turning project progress-tracking principles into a free self-study plan tool.">
+<link rel="canonical" href="https://brianontech.com/project/plan-tracker-tool.html">
+<link rel="alternate" hreflang="vi" href="https://brianontech.com/project/cong-cu-ke-hoach-tien-do.html">
+<link rel="alternate" hreflang="en" href="https://brianontech.com/project/plan-tracker-tool.html">
+<link rel="icon" type="image/svg+xml" href="https://brianontech.com/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://brianontech.com/style.css?v=20261230b">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="brand" href="https://brianontech.com/en.html"><img src="https://brianontech.com/favicon.svg" alt="">Brianontech</a>
+<nav class="nav"><a href="https://brianontech.com/en.html">Home</a><a aria-current="true" href="https://brianontech.com/project/en.html">Projects</a><a href="https://brianontech.com/3d/en.html">Technical</a><a href="https://brianontech.com/cv/en.html">CV</a><a href="https://brianontech.com/ke-hoach/en.html">Planner</a></nav>
+<div class="tools"><a href="https://brianontech.com/project/cong-cu-ke-hoach-tien-do.html" lang="vi">VI</a><a href="https://brianontech.com/project/plan-tracker-tool.html" lang="en" aria-current="true">EN</a>
+<button class="theme" type="button" aria-label="Toggle light and dark" title="Toggle light and dark"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></button><a class="cta" href="https://brianontech.com/project-tracker.html">Latest post</a></div>
+</div></header>
+<main>
+<article class="w article">
+<header class="head">
+<p class="tag"><a href="https://brianontech.com/project/en.html">Project management</a></p>
+<h1>A plan and progress tracker: bringing project tracking to everyday goals</h1>
+<p class="lead">A project at work, a personal goal or a few months learning a skill all share the same shape: a goal, a deadline and tasks every day. This post covers how I turned the progress-tracking habits I use at work into a free tool anyone can use, for anything.</p>
+<p class="meta"><span>Dec 29, 2026, updated Dec 30, 2026</span><span>4 min read</span><span>Tool I built</span></p>
+</header>
+<img class="cover" src="https://brianontech.com/img-plan.jpg" alt="Laptop and planner on a wooden desk">
+<dl class="facts">
+<div><dt>Role</dt><dd>Requirements, review and use</dd></div>
+<div><dt>Time</dt><dd>Built in one day</dd></div>
+<div><dt>Tech</dt><dd>HTML, CSS, JavaScript</dd></div>
+<div><dt>Result</dt><dd>Free tool, Vietnamese and English</dd></div>
+</dl>
+<div class="doc">
+<h2>Background</h2>
+<p>Anything that runs for a few weeks or months is usually split into phases, with a few small tasks each day. A notebook or a spreadsheet holds the data, but it doesn't answer three questions at a glance: how many days are left, which phase am I in, and what do I do today.</p>
+<p>At work I answer those questions with one shared tracker. This is my first product built with an AI assistant: write the requirements as if for a product, build it with AI, then review and use it myself. I first made it to track my own learning, then saw the same approach fits any kind of work, so I turned it into a general tool for managing work, project progress or simply personal tasks. Learning is now just one way to use it.</p>
+<h2>Goal and what done means</h2>
+<ul>
+<li><b>Goal:</b> open the page and see the days left, the current phase and today's task list straight away.</li>
+<li><b>Done means:</b> ticking a task takes one tap, it works well on a phone, and anyone can set it up without an account.</li>
+<li><b>Out of scope:</b> no server, no automatic sync between devices, no reminder notifications.</li>
+</ul>
+<h2>Project principles built into the tool</h2>
+<ul class="pairs">
+<li><b>Write it down</b><span>Every day is one square. Tick a task and it is saved, so there is nothing to remember about yesterday.</span></li>
+<li><b>Ask what done means</b><span>Each day has a task list with minutes. All done fills the square; partly done shades it lightly.</span></li>
+<li><b>Clear milestones</b><span>The plan is split into phases and milestones, each with a date and the days left.</span></li>
+<li><b>One shared picture</b><span>One page shows it all: days left, a progress bar, the streak, the current phase and progress by item against the target.</span></li>
+</ul>
+<h2>The steps</h2>
+<ol class="tl">
+<li><small>Step 1</small><h3>Write the requirements</h3><p>List what to see on opening the page, what users enter themselves, and what is out of scope.</p></li>
+<li><small>Step 2</small><h3>Build a personal version</h3><p>Make one for myself first to test the layout and the daily ticking.</p></li>
+<li><small>Step 3</small><h3>Split out a shared version</h3><p>Remove all personal data, let visitors enter their own goal, phases and daily tasks, and add three samples to start with one tap: a work project, personal tasks and learning a skill.</p></li>
+<li><small>Step 4</small><h3>Test and publish</h3><p>Check on desktop and phone, light and dark, Vietnamese and English, then put it on the site.</p></li>
+</ol>
+<h2>Problems and fixes</h2>
+<ul class="pairs">
+<li><b>Personal data vs a public tool</b><span>Two separate versions. The one on the site holds nobody's data, and progress stays in the visitor's own browser.</span></li>
+<li><b>No server, so how to switch devices</b><span>Export and import buttons: take the file to another device and all progress comes back.</span></li>
+<li><b>Everyone has a different goal</b><span>Everything can be edited, plus a sample for each kind of work for anyone who doesn't know where to start.</span></li>
+<li><b>Fixed, but the browser shows the old version</b><span>A version number in the file links, raised on every change, so browsers load the new files.</span></li>
+</ul>
+<h2>Result</h2>
+<p>The <a href="https://brianontech.com/ke-hoach/en.html"><b>Plan & progress tracker</b></a> works on desktop and phone, in Vietnamese and English. Users set their goal, target date, phases, daily tasks and milestones, then tick them off day by day, for a work project, personal tasks or learning.</p>
+<div class="take"><h3>Lessons</h3><ul><li>Writing down what done means before building saves rounds of rework.</li><li>Separate personal data from the public version from the start, instead of stripping it out later.</li></ul></div>
+<h2>Possible next steps</h2>
+<ul class="checks">
+<li>Add a week-by-week review of progress.</li>
+<li>Let users print or export the plan as a one-page summary.</li>
+<li>Ask a few real users what is missing.</li>
+</ul>
+</div>
+<div class="btns next"><a class="btn ghost" href="https://brianontech.com/project/en.html">← Back to Projects</a><a class="btn" href="https://brianontech.com/ke-hoach/en.html">Open the tool →</a></div>
+</article>
+</main>
+<footer><div class="w">
+<div class="f">
+<div><h3>Brianontech</h3><p>Notes on project management and furniture product development.</p></div>
+<div><h3>Go to</h3><a href="https://brianontech.com/en.html">Home</a><a href="https://brianontech.com/project/en.html">Projects</a><a href="https://brianontech.com/3d/en.html">Technical</a><a href="https://brianontech.com/cv/en.html">CV</a><a href="https://brianontech.com/ke-hoach/en.html">Planner</a></div>
+<div><h3>Language</h3><a href="https://brianontech.com/project/cong-cu-ke-hoach-tien-do.html" lang="vi">Tiếng Việt</a><a href="https://brianontech.com/project/plan-tracker-tool.html" lang="en">English</a></div>
+</div>
+<p class="copy">© 2026 Brianontech &middot; Photos: Pexels</p>
+</div></footer>
+<script>document.querySelector('.theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}}</script>
+</body>
+</html>
