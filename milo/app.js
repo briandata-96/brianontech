@@ -1,4 +1,4 @@
-/* Kế hoạch & tiến độ – brianontech.com/ke-hoach/
+/* Milo: kế hoạch & tiến độ – brianontech.com/milo/
    Không có máy chủ: cấu hình và tiến độ chỉ nằm trong localStorage của trình duyệt người xem.
    Xuất/nhập file JSON để chuyển máy. */
 (function(){
@@ -259,7 +259,7 @@ function submit(){
 /* ---- xuất / nhập ---- */
 function exportFile(){
   var b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'}),a=document.createElement('a');
-  a.href=URL.createObjectURL(b);a.download=(L==='vi'?'ke-hoach-':'plan-')+today()+'.json';
+  a.href=URL.createObjectURL(b);a.download='milo-'+today()+'.json';
   document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
 }
 function importFile(file){
