@@ -1,11 +1,6 @@
-/* Lộ trình học: trang công cụ. Màu nhấn cam, nền trắng/đen tối giản, font Sora. Dữ liệu chỉ ở localStorage của người xem. */
-:root{--tone:#ff5a1f;--bg:#f7f7f7}
-:root[data-theme="dark"]{--bg:#0b0b0c;--card:#151517;--hair:#26262a;--accent:#ff7a47;--foot:#121214}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0c;--card:#151517;--hair:#26262a;--accent:#ff7a47;--foot:#121214}}
-:root:not([data-theme="dark"]){--card:#fff;--hair:#ececee;--foot:#17181b}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#151517;--hair:#26262a}}
+/* Lộ trình học: trang công cụ. Dùng chung màu, font, header và footer của cả web (style.css). Dữ liệu chỉ ở localStorage của người xem. */
 
-.rm{--o:#ff5a1f;--soft:color-mix(in srgb,#ff5a1f 26%,var(--card));--mute:color-mix(in srgb,var(--ink) 7%,var(--card));font-family:'Sora',var(--font);padding-bottom:24px}
+.rm{--o:var(--accent);--soft:color-mix(in srgb,var(--accent) 18%,var(--card));--mute:color-mix(in srgb,var(--ink) 7%,var(--card));padding-bottom:24px}
 .rm *{font-family:inherit}
 .rm-head{padding:clamp(28px,5vw,48px) 0 18px}
 .rm-head .tag{color:var(--o)}
@@ -22,7 +17,7 @@
 .rm-acts{display:flex;gap:8px;flex-wrap:wrap}
 .rm-b{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--hair);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;cursor:pointer;line-height:1.2}
 .rm-b:hover{border-color:var(--o);color:var(--o)}
-.rm-b.pri{background:var(--o);border-color:var(--o);color:#fff}
+.rm-b.pri{background:var(--tone);border-color:var(--tone);color:#fff}
 .rm-b.pri:hover{filter:brightness(1.06);color:#fff}
 .rm-b.big{padding:13px 22px;font-size:15px}
 .rm-b input{display:none}

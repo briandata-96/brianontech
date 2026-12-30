@@ -171,9 +171,10 @@ main:has(>.band)+footer{margin-top:0}
 }
 @media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}.feature{grid-template-columns:1fr}.visual{min-height:220px}}
 @media(max-width:620px){
-.nav{display:none}
+.nav{display:flex;flex:1;min-width:0;gap:14px;font-size:13px;margin:0 0 0 4px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
 .top .w{gap:10px;height:62px}
-.brand{font-size:18px;gap:8px}
+.brand{font-size:0;gap:0}
 .brand img{width:30px;height:30px}
 .grid,.journey ol,footer .f{grid-template-columns:1fr}
 .card{flex-direction:row}
@@ -228,7 +229,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 .links li{padding:6px 0;font-weight:700;font-size:14px;color:var(--accent)}
 @media(max-width:960px){.steps,.steps.six{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:860px){.cv-grid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:620px){.steps,.steps.six{grid-template-columns:minmax(0,1fr)}.sub .nav{display:flex;gap:14px;font-size:13px;margin:0 0 0 4px}.sub .brand{font-size:0;gap:0}}
+@media(max-width:620px){.steps,.steps.six{grid-template-columns:minmax(0,1fr)}}
 @media print{.top,footer,.no-print{display:none!important}body,html{background:#fff;color:#000}.doc,.panel{box-shadow:none;border:1px solid #ddd}.head{padding:0 0 16px}.cv-grid{grid-template-columns:minmax(0,1fr) 240px}}
 
 /* ---- khuôn bài viết ở trang riêng (3d, project, cv): mau-bai-viet.html / post-template.html ---- */
@@ -269,11 +270,11 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 /* ---- thẻ công cụ (trang chủ, trang Dự án) dẫn tới /lo-trinh/ ---- */
 .toolcard{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:center;background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:clamp(22px,4vw,36px);transition:transform .2s,box-shadow .2s}
 .toolcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-up)}
-.toolcard .tag{color:#ff5a1f}
+.toolcard .tag{color:var(--accent)}
 .toolcard h3{font-size:clamp(20px,2.6vw,26px);margin:8px 0 8px;letter-spacing:-.025em}
 .toolcard p:not(.tag){color:var(--grey);font-size:15px;max-width:520px}
-.toolcard .btn{background:#ff5a1f;margin-top:18px}
-.heatmini{width:100%;height:auto;color:var(--ink)}
+.toolcard .btn{background:var(--tone);margin-top:18px}
+.heatmini{width:100%;height:auto;color:var(--accent)}
 @media(max-width:720px){.toolcard{grid-template-columns:minmax(0,1fr)}.heatmini{max-width:260px}}
 @media(prefers-reduced-motion:reduce){.toolcard{transition:none}}
 
