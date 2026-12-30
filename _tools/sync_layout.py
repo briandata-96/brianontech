@@ -101,6 +101,20 @@ def build(path, html):
     out = re.sub(r'<link href="https://fonts\.googleapis\.com/css2\?[^"]*" rel="stylesheet">', FONTS, out)
     return out
 
+IMG_RE = re.compile(r'<img(?P<pre>[^>]*?) src="(?P<base>(?:https://brianontech\.com/)?)(?P<name>img-[a-z0-9-]+)\.jpg"(?P<post>[^>]*)>')
+
+def add_srcset(html):
+    """Ảnh nào có bản lớn img-ten-2400.jpg trong repo thì thêm srcset để màn hình nét (retina) tải bản lớn."""
+    def fix(m):
+        tag = m.group(0)
+        if "srcset=" in tag or not os.path.exists(m.group("name") + "-2400.jpg"):
+            return tag
+        base, name = m.group("base"), m.group("name")
+        sizes = "(max-width: 1120px) 100vw, 1080px" if 'class="cover"' in tag else "(max-width: 720px) 100vw, 540px"
+        return (f'<img{m.group("pre")} src="{base}{name}.jpg" srcset="{base}{name}.jpg 1200w, {base}{name}-2400.jpg 2400w"'
+                f' sizes="{sizes}"{m.group("post")}>')
+    return IMG_RE.sub(fix, html)
+
 def main():
     root = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
     os.chdir(root)
@@ -112,6 +126,7 @@ def main():
         if new is None:
             print("bỏ qua (không có header chuẩn):", f, file=sys.stderr)
             continue
+        new = add_srcset(new)
         if new != html:
             open(f, "w", encoding="utf-8").write(new)
             changed.append(f)
